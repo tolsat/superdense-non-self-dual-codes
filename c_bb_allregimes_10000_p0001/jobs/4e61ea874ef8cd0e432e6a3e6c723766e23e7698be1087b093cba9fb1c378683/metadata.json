@@ -1,0 +1,26 @@
+{
+  "code": "bb72",
+  "mode": "baseline",
+  "basis": "Z",
+  "rounds": 6,
+  "data_qubits": 72,
+  "total_qubits": 144,
+  "logical_qubits": 12,
+  "pair_batches": 18,
+  "round_ticks": [
+    288,
+    288,
+    288,
+    288,
+    288,
+    288
+  ],
+  "noise": {
+    "p1": 1e-05,
+    "p2": 0.0001,
+    "pm": 1e-05,
+    "pr": 1e-05,
+    "pi": 1.0000000000000002e-06
+  },
+  "fault_distance_status": "not certified"
+}

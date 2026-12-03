@@ -1,0 +1,41 @@
+{
+  "code": "surface_d5",
+  "mode": "baseline",
+  "basis": "Z",
+  "regime": "uniform",
+  "p": 0.003,
+  "decoder": {
+    "max_bp_iters": 30,
+    "bp_method": "minimum_sum",
+    "osd_order": 0
+  },
+  "shots": 100000,
+  "block_failures": 41117,
+  "observable_failures": [
+    41117
+  ],
+  "decode_seconds": 442.1234598996234,
+  "sample_seconds": 0.5721316997078247,
+  "rounds": 5,
+  "round_ticks": [
+    48,
+    48,
+    48,
+    48,
+    48
+  ],
+  "total_qubits": 49,
+  "noise": {
+    "p1": 0.003,
+    "p2": 0.003,
+    "pm": 0.003,
+    "pr": 0.003,
+    "pi": 0.003
+  },
+  "fault_columns": 1593,
+  "detectors": 120,
+  "observables": 1,
+  "invisible_logical_mechanisms": [],
+  "fault_distance_status": "not certified",
+  "latest_setup_seconds": 0.5351117999816779
+}

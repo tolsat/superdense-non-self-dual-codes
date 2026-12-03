@@ -1,0 +1,39 @@
+{
+  "code": "surface_d3",
+  "mode": "superdense",
+  "basis": "X",
+  "regime": "uniform",
+  "p": 0.003,
+  "decoder": {
+    "max_bp_iters": 30,
+    "bp_method": "minimum_sum",
+    "osd_order": 0
+  },
+  "shots": 100000,
+  "block_failures": 17405,
+  "observable_failures": [
+    17405
+  ],
+  "decode_seconds": 28.78754560035304,
+  "sample_seconds": 0.14463940015411936,
+  "rounds": 3,
+  "round_ticks": [
+    29,
+    29,
+    29
+  ],
+  "total_qubits": 17,
+  "noise": {
+    "p1": 0.003,
+    "p2": 0.003,
+    "pm": 0.003,
+    "pr": 0.003,
+    "pi": 0.003
+  },
+  "fault_columns": 362,
+  "detectors": 24,
+  "observables": 1,
+  "invisible_logical_mechanisms": [],
+  "fault_distance_status": "not certified",
+  "latest_setup_seconds": 0.0471440999826882
+}

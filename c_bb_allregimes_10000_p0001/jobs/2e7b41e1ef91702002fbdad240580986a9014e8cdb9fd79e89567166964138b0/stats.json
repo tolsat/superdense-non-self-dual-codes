@@ -1,0 +1,53 @@
+{
+  "code": "bb72",
+  "mode": "superdense",
+  "basis": "X",
+  "regime": "idle_dominated",
+  "p": 0.0001,
+  "decoder": {
+    "max_bp_iters": 30,
+    "bp_method": "minimum_sum",
+    "osd_order": 0
+  },
+  "shots": 10000,
+  "block_failures": 211,
+  "observable_failures": [
+    100,
+    102,
+    94,
+    89,
+    92,
+    84,
+    112,
+    117,
+    118,
+    110,
+    104,
+    95
+  ],
+  "decode_seconds": 1421.5403884000552,
+  "sample_seconds": 0.16659009983413853,
+  "rounds": 6,
+  "round_ticks": [
+    216,
+    216,
+    216,
+    216,
+    216,
+    216
+  ],
+  "total_qubits": 144,
+  "noise": {
+    "p1": 1e-05,
+    "p2": 1e-05,
+    "pm": 1e-05,
+    "pr": 1e-05,
+    "pi": 0.0001
+  },
+  "fault_columns": 21524,
+  "detectors": 432,
+  "observables": 12,
+  "invisible_logical_mechanisms": [],
+  "fault_distance_status": "not certified",
+  "latest_setup_seconds": 5.49108239999623
+}
